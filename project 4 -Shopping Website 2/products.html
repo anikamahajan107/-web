@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All | Blushcart</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A little treat for you — enjoy 10% off your first order</div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">b.</span>
+      <span>blushcart<small>STYLE • BEAUTY • EVERYDAY</small></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle">☰</button>
+    <nav class="main-nav" id="main-nav">
+      <a href="index.html">Home</a>
+      <a class="active" href="products.html">Shop</a>
+      <a href="categories.html">Categories</a>
+      <a href="about.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-link" href="#cart-section">♡ <span id="cart-count">0</span></a>
+      <a class="icon-link wishlist-header-link" href="products.html#wishlist-items" aria-label="Wishlist">♥ <span id="wishlist-count">0</span></a>
+      <button class="theme-toggle" aria-label="Toggle dark mode">☾</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <span class="eyebrow">THE BLUSHCART EDIT</span>
+      <h1>Good finds, <em>right this way.</em></h1>
+      <p>Browse the little things that make your everyday feel special.</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> / Shop all</div>
+    </section>
+
+    <section class="section shop-section">
+      <div class="shop-toolbar">
+        <div>
+          <span class="eyebrow">YOUR NEXT FAVOURITE</span>
+          <h2>Shop all products</h2>
+          <p id="results-message" class="muted">Loading products...</p>
+        </div>
+
+        <div class="shop-tools">
+          <input type="search" id="product-search" placeholder="Search products..." aria-label="Search products">
+          <select id="category-filter" aria-label="Filter by category">
+            <option value="All">All categories</option>
+            <option value="Fashion">Fashion</option>
+            <option value="Accessories">Accessories</option>
+            <option value="Lifestyle">Lifestyle</option>
+          </select>
+          <select id="sort-products" aria-label="Sort products">
+            <option value="default">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="product-grid" id="product-grid"></div>
+
+      <section class="cart-section" id="cart-section">
+        <div class="section-heading heading-row">
+          <div>
+            <span class="eyebrow">YOUR LITTLE BAG</span>
+            <h2>Shopping cart</h2>
+            <p>Everything you've fallen for, in one place.</p>
+          </div>
+          <button class="btn btn-outline" id="clear-cart">Clear cart</button>
+        </div>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-summary">
+          <div>
+            <span class="muted">Estimated total</span>
+            <strong id="cart-total">₹0</strong>
+          </div>
+          <button class="btn btn-dark" id="checkout-button">Continue to checkout ↗</button>
+        </div>
+        <p id="checkout-message" class="form-message"></p>
+      </section>
+
+      <section class="wishlist-section">
+        <div class="section-heading heading-row">
+          <div>
+            <span class="eyebrow">SAVED WITH LOVE</span>
+            <h2>Your wishlist</h2>
+            <p>Keep the things you love close.</p>
+          </div>
+        </div>
+        <div id="wishlist-items" class="wishlist-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <dialog class="checkout-dialog" id="checkout-dialog">
+    <button class="dialog-close" id="close-checkout" aria-label="Close checkout">×</button>
+    <div class="checkout-heading">
+      <span class="eyebrow">JUST A FEW MORE DETAILS</span>
+      <h2>Complete your order</h2>
+      <p class="muted">Your little favourites are almost yours.</p>
+    </div>
+    <div class="checkout-layout">
+      <form id="checkout-form" class="checkout-form">
+        <h3>Delivery details</h3>
+        <div class="form-row">
+          <div><label for="checkout-name">Full name</label><input id="checkout-name" name="name" type="text" placeholder="Your full name" required></div>
+          <div><label for="checkout-phone">Phone number</label><input id="checkout-phone" name="phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" required></div>
+        </div>
+        <label for="checkout-email">Email address</label>
+        <input id="checkout-email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="checkout-address">Full delivery address</label>
+        <textarea id="checkout-address" name="address" rows="3" placeholder="House no., street, area" required></textarea>
+        <div class="form-row">
+          <div><label for="checkout-city">City</label><input id="checkout-city" name="city" type="text" placeholder="City" required></div>
+          <div><label for="checkout-pin">PIN code</label><input id="checkout-pin" name="pin" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="6-digit PIN code" required></div>
+        </div>
+        <label for="checkout-payment">Payment method</label>
+        <select id="checkout-payment" name="payment" required>
+          <option value="">Choose payment method</option>
+          <option value="Cash on Delivery">Cash on Delivery</option>
+          <option value="UPI (demo only)">UPI (demo only)</option>
+        </select>
+        <p class="checkout-demo-note">Demo checkout only. No real payment will be processed and no order will be sent to a store.</p>
+        <button class="btn btn-dark checkout-submit" type="submit">Place demo order ↗</button>
+        <p id="checkout-form-message" class="form-message" aria-live="polite"></p>
+      </form>
+      <aside class="checkout-order">
+        <h3>Order summary</h3>
+        <div id="checkout-order-items"></div>
+        <div class="checkout-total"><span>Total</span><strong id="checkout-order-total">₹0</strong></div>
+      </aside>
+    </div>
+  </dialog>
+
+  <dialog class="order-success-dialog" id="order-success-dialog">
+    <div class="order-success-content">
+      <span class="success-mark">✓</span>
+      <span class="eyebrow">ORDER CONFIRMED</span>
+      <h2>Thank you for shopping with us!</h2>
+      <p id="order-success-text">Your demo order has been placed successfully.</p>
+      <p class="muted">This is a college project demonstration. No real order or payment was made.</p>
+      <button class="btn btn-dark" id="close-order-success">Continue shopping</button>
+    </div>
+  </dialog>
+
+  <dialog class="product-dialog" id="product-dialog">
+    <button class="dialog-close" id="close-dialog" aria-label="Close details">×</button>
+    <div id="product-detail-content"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div>
+        <a class="brand footer-brand" href="index.html"><span class="brand-mark">b.</span><span>blushcart<small>STYLE • BEAUTY • EVERYDAY</small></span></a>
+        <p>For the everyday moments that deserve a little extra lovely.</p>
+      </div>
+      <div><h4>Explore</h4><a href="products.html">Shop all</a><a href="categories.html">Categories</a><a href="about.html">Our story</a></div>
+      <div><h4>Need help?</h4><a href="contact.html">Contact us</a><a href="#cart-section">Your cart</a></div>
+      <div><h4>Follow the feeling</h4><p>Instagram · Pinterest · YouTube</p><p>hello@blushcart.example</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Blushcart. College project demo.</span><span>Made with ♡ and a little blush.</span></div>
+  </footer>
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+</body>
+</html>
