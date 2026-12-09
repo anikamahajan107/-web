@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal - GCET Jammu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="portal-layout">
+
+  <aside class="sidebar">
+    <h2>GCET Jammu</h2>
+    <p>Student Portal</p>
+
+    <a href="student-portal.html">🏠 Dashboard</a>
+    <a href="profile.html">👤 Profile</a>
+    <a href="courses.html">📚 Courses</a>
+    <a href="results.html">📊 Results</a>
+    <a href="gallery.html">🖼️ Gallery</a>
+
+    <button type="button" id="themeToggle" class="sidebar-button">🌙 Dark Mode</button>
+    <button type="button" id="logoutBtn" class="sidebar-button">↪ Logout</button>
+  </aside>
+
+  <main class="portal-main">
+
+    <div class="portal-header">
+      <h1 id="welcomeHeading">Welcome!</h1>
+      <p id="studentSubheading">Your student dashboard</p>
+      <p id="portalDateTime" class="muted"></p>
+    </div>
+
+    <div class="portal-cards">
+      <div class="portal-card">
+        <h2>5</h2>
+        <p>Current Courses</p>
+      </div>
+
+      <div class="portal-card">
+        <h2>78.5%</h2>
+        <p>Sample Average</p>
+      </div>
+
+      <div class="portal-card">
+        <h2>3rd</h2>
+        <p>Semester</p>
+      </div>
+
+      <div class="portal-card">
+        <h2>GCET</h2>
+        <p>College</p>
+      </div>
+    </div>
+
+    <div class="portal-content">
+
+      <section class="portal-section">
+        <h2>Student Information</h2>
+
+        <table>
+          <tr>
+            <th>Name</th>
+            <td id="studentName"></td>
+          </tr>
+          <tr>
+            <th>Roll Number</th>
+            <td id="studentRoll"></td>
+          </tr>
+          <tr>
+            <th>Branch</th>
+            <td id="studentBranch"></td>
+          </tr>
+          <tr>
+            <th>Semester</th>
+            <td id="studentSemester"></td>
+          </tr>
+          <tr>
+            <th>Email</th>
+            <td id="studentEmail"></td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="portal-section">
+        <h2>Recent Notices</h2>
+        <ul>
+          <li>Mid Term Examination Schedule</li>
+          <li>Project Submission Guidelines</li>
+          <li>College Holiday Notice</li>
+          <li>Placement Drive Registration</li>
+        </ul>
+      </section>
+
+    </div>
+
+    <section class="portal-section calculator">
+      <h2>Student Marks Calculator</h2>
+      <p>Enter marks for five subjects (0–100 each).</p>
+
+      <div class="marks-grid">
+        <label>Subject 1 <input type="number" id="mark1" min="0" max="100"></label>
+        <label>Subject 2 <input type="number" id="mark2" min="0" max="100"></label>
+        <label>Subject 3 <input type="number" id="mark3" min="0" max="100"></label>
+        <label>Subject 4 <input type="number" id="mark4" min="0" max="100"></label>
+        <label>Subject 5 <input type="number" id="mark5" min="0" max="100"></label>
+      </div>
+
+      <button type="button" class="button" id="calculateBtn">Calculate Result</button>
+
+      <p id="calculatorMessage" class="form-message" aria-live="polite"></p>
+      <div id="calculatorResult" class="result-summary"></div>
+    </section>
+
+  </main>
+</div>
+
+<button type="button" id="backToTop" class="back-to-top">↑ Top</button>
+
+<script src="js/portal.js"></script>
+<script src="js/calculator.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
+

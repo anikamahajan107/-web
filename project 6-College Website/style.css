@@ -1,0 +1,718 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff4e6;
+  color: #333;
+  line-height: 1.6;
+}
+
+.college-header {
+  background: #c19a6b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 15px;
+  text-align: center;
+}
+
+.college-header img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+}
+
+.college-header h1 {
+  font-size: 27px;
+  color: #8b1e2d;
+}
+
+.college-header p {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.site-nav, nav {
+  background: #7b4b3a;
+  color: white;
+  padding: 12px 25px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.site-nav h2, nav h2 {
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+nav a, .site-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 10px;
+}
+
+nav a:hover, .site-nav a:hover {
+  color: #ffd6d6;
+}
+
+.login-button {
+  display: inline-block;
+  background: #7b4b3a;
+  border: 1px solid white;
+  border-radius: 5px;
+  color: white;
+  padding: 9px 15px;
+  text-decoration: none;
+  margin-left: auto;
+  cursor: pointer;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+.hero {
+  padding: 50px 5%;
+  background: #ffe8d6;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.hero-image, .hero-content {
+  flex: 1;
+}
+
+.hero-image img {
+  width: 100%;
+  max-height: 430px;
+  object-fit: cover;
+  border: 6px solid white;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px #c9b5a5;
+}
+
+.hero h1 {
+  font-size: 38px;
+  color: #7b4b3a;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.button {
+  display: inline-block;
+  background: #7b4b3a;
+  color: white;
+  padding: 11px 22px;
+  border: 0;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.button:hover, .login-button:hover {
+  background: #5e382c;
+  color: white;
+}
+
+.secondary-button {
+  background: #777;
+}
+
+.about, .welcome, .page {
+  width: 86%;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 35px;
+  background: #fffdf9;
+  border: 1px solid #ead8c8;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #e0d0c0;
+}
+
+.about h2, .welcome h2, .page h1 {
+  color: #6b2737;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.about p, .welcome p {
+  color: #6b2737;
+  margin-bottom: 12px;
+}
+
+.hidden-info {
+  display: none;
+}
+
+.faculty-grid, .gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  padding: 20px;
+  background: #fff8f0;
+  border: 1px solid #ead8c8;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px #d8c5b5;
+}
+
+.gallery img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 4px solid #7b4b3a;
+  cursor: zoom-in;
+}
+
+.gallery img:hover {
+  transform: scale(1.02);
+}
+
+.gallery-hint {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 18px;
+}
+
+th, td {
+  border: 1px solid #c9b5a5;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background: #7b4b3a;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #fff8f0;
+}
+
+form {
+  max-width: 700px;
+  margin: auto;
+}
+
+form label, .login-box label {
+  display: block;
+  font-weight: bold;
+  margin-top: 14px;
+}
+
+input[type=text], input[type=email], input[type=date],
+input[type=tel], input[type=password], input[type=number],
+select, textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #c9b5a5;
+  border-radius: 6px;
+  font-size: 16px;
+  margin-top: 5px;
+}
+
+.inline {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.inline label {
+  font-weight: normal;
+  margin: 0;
+}
+
+.inline input {
+  width: auto;
+}
+
+.form-buttons {
+  margin-top: 24px;
+  display: flex;
+  gap: 12px;
+}
+
+footer {
+  background: #7b4b3a;
+  color: white;
+  text-align: center;
+  padding: 22px;
+  margin-top: 45px;
+}
+
+.login-page {
+  min-height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4dddd;
+  padding: 40px 18px;
+}
+
+.login-box {
+  width: 420px;
+  max-width: 100%;
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px #cdb8b8;
+}
+
+.login-box h1 {
+  text-align: center;
+  color: #8b1e2d;
+}
+
+.login-box > p {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.login-box .login-button {
+  width: 100%;
+  margin: 18px 0 0;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.remember label {
+  margin: 0;
+  font-weight: normal;
+}
+
+.remember input {
+  width: auto;
+}
+
+.demo-credentials {
+  margin-top: 22px;
+  padding: 12px;
+  background: #fff4e6;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.form-message {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.error {
+  color: #b00020;
+}
+
+.success {
+  color: #16733b;
+}
+
+.portal-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #fff4e6;
+}
+
+.sidebar {
+  width: 230px;
+  flex-shrink: 0;
+  background: #7b4b3a;
+  padding: 25px 15px;
+  color: white;
+}
+
+.sidebar h2, .sidebar p {
+  text-align: center;
+}
+
+.sidebar p {
+  margin-bottom: 25px;
+}
+
+.sidebar a, .sidebar-button {
+  display: block;
+  width: 100%;
+  color: white;
+  background: transparent;
+  text-align: left;
+  text-decoration: none;
+  padding: 12px;
+  margin: 5px 0;
+  border: 0;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.sidebar a:hover, .sidebar-button:hover {
+  background: #6b3f31;
+}
+
+.portal-main {
+  flex: 1;
+  min-width: 0;
+  padding: 35px;
+}
+
+.portal-header {
+  margin-bottom: 25px;
+}
+
+.portal-header h1 {
+  color: #7b4b3a;
+}
+
+.muted {
+  color: #777;
+  font-size: 14px;
+}
+
+.portal-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.portal-card {
+  background: white;
+  padding: 22px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px #ddd;
+  border-top: 5px solid #7b4b3a;
+}
+
+.portal-card h2 {
+  color: #7b4b3a;
+}
+
+.portal-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 22px;
+}
+
+.portal-section {
+  background: white;
+  padding: 25px;
+  margin-top: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px #ddd;
+}
+
+.portal-section h1, .portal-section h2 {
+  color: #8b1e2d;
+  margin-bottom: 14px;
+}
+
+.portal-section th, .portal-section td {
+  text-align: left;
+}
+
+.portal-section th {
+  width: 30%;
+  background: #f4dddd;
+  color: #8b1e2d;
+}
+
+.portal-content ul {
+  padding-left: 22px;
+}
+
+.portal-content li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.marks-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.marks-grid label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.result-summary {
+  margin-top: 18px;
+  padding: 18px;
+  background: #f4dddd;
+  border-radius: 8px;
+}
+
+.result-summary p {
+  margin: 5px 0;
+}
+
+.profile-page {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.profile-page h1 {
+  text-align: center;
+  color: #8b1e2d;
+  margin-bottom: 25px;
+}
+
+.profile-box {
+  background: white;
+  padding: 35px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px #ddd;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.profile-box img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 14px;
+  background: #7b4b3a;
+  color: white;
+  cursor: pointer;
+}
+
+.image-modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  background: rgba(0,0,0,.88);
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 35px;
+}
+
+.image-modal.open {
+  display: flex;
+}
+
+.image-modal img {
+  max-width: 90%;
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+.image-modal p {
+  color: white;
+  margin-top: 12px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  font-size: 38px;
+  background: none;
+  color: white;
+  border: 0;
+  cursor: pointer;
+}
+
+.dark-mode {
+  background: #202124;
+  color: #eee;
+}
+
+.dark-mode .about,
+.dark-mode .welcome,
+.dark-mode .page,
+.dark-mode .portal-section,
+.dark-mode .portal-card,
+.dark-mode .profile-box,
+.dark-mode .login-box {
+  background: #303238;
+  color: #eee;
+  border-color: #555;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode p,
+.dark-mode label {
+  color: #eee;
+}
+
+.dark-mode .hero {
+  background: #292b30;
+}
+
+.dark-mode .hero h1 {
+  color: #f0c9b6;
+}
+
+.dark-mode .portal-layout {
+  background: #202124;
+}
+
+.dark-mode .result-summary,
+.dark-mode .demo-credentials {
+  background: #454047;
+}
+
+.dark-mode tr:nth-child(even) {
+  background: #3a3b40;
+}
+
+.dark-mode th {
+  background: #5b3430;
+  color: white;
+}
+
+.dark-mode td {
+  border-color: #555;
+}
+
+@media (max-width: 900px) {
+  .portal-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .portal-content {
+    grid-template-columns: 1fr;
+  }
+
+  .marks-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .site-nav, nav {
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: block;
+    margin-left: auto;
+    padding: 8px 12px;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nav-links.show-nav {
+    display: flex;
+  }
+
+  .login-button {
+    margin-left: 0;
+  }
+
+  .hero-container, .profile-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .faculty-grid, .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .about, .welcome, .page {
+    width: 92%;
+    padding: 22px;
+  }
+
+  .portal-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .portal-main {
+    padding: 20px;
+  }
+
+  .portal-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .portal-content {
+    grid-template-columns: 1fr;
+  }
+
+  .marks-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .college-header {
+    flex-direction: column;
+  }
+}
